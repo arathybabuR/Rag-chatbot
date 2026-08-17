@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-multipart
+websockets
+pydantic-settings
+langchain
+langchain-google-genai
+langchain-community
+langchain-chroma
+chromadb
+pypdf
+docx2txt
+rank-bm25
+beautifulsoup4
+requests
+python-dotenv
+unstructured
